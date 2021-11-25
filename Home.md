@@ -1,6 +1,6 @@
 ## SIREN - SEN's Renewable Energy Network Tool
 
-SIREN is being developed by SEN, Sustainable Energy Now, a not-for-profit organisation in Western Australia ([http://www.sen.asn.au](http://www.sen.asn.au)). 
+SIREN has been developed by SEN, Sustainable Energy Now, a not-for-profit organisation in Western Australia ([http://www.sen.asn.au](http://www.sen.asn.au)). 
 
 SIREN demonstrates how electricity demand may be met by a mix of renewable energy sources. Users explore potential location and scale of renewable energy sources (stations, storage, transmission) to meet electricity demand.
 SIREN allows you to build scenarios for the energy mix for your area of interest. It is based around the map of your chosen area and allows you to visualise the layout of the existing electricity network plus the additional stations you place on the map to build your scenario(s). The map initially shows the main skeleton of the existing electricity grid infrastructure and current generation stations.
